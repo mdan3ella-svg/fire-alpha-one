@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fire | Alpha One - Modular Response</title>
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Feather Icons for lightweight SVGs -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        /* Setup for custom syntax highlighting look in the API payload block */
+        .token-string { color: #4ade80; }
+        .token-key { color: #94a3b8; }
+    </style>
+</head>
+<body class="min-h-screen bg-[#0a0a0a] text-neutral-200 font-sans selection:bg-red-500/30 selection:text-white pb-20">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-md border-b border-neutral-800 w-full">
+        <div class="max-w-[1920px] mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 bg-red-600 rounded-sm flex items-center justify-center font-bold text-white tracking-tighter">
+                    A1
+                </div>
+                <h1 class="text-2xl font-bold tracking-widest text-white uppercase">
+                    Fire <span class="text-neutral-500 font-light">|</span> Alpha One
+                </h1>
+            </div>
+            <nav class="hidden md:flex gap-8 text-sm font-medium tracking-wider text-neutral-400">
+                <a href="#interactive" class="hover:text-red-500 transition-colors">OVERVIEW</a>
+                <a href="#interactive" class="hover:text-red-500 transition-colors">3D EXPLORER</a>
+                <a href="#specifications" class="hover:text-red-500 transition-colors">SPECIFICATIONS</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section - The Presentation Board -->
+    <section id="interactive" class="w-full bg-[#111] pt-8 pb-16">
+        <div class="max-w-[1920px] mx-auto px-4 lg:px-8">
+            
+            <!-- Main Title Area -->
+            <div class="mb-8 text-center max-w-4xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
+                    State-of-the-Art <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-red-700">Modular Response</span>
+                </h2>
+                <p class="text-lg text-neutral-400">
+                    A fully integrated, rapid-deployment civic emergency and medical service enclosure engineered for ultimate resilience.
+                </p>
+            </div>
+
+            <!-- Presentation Board Overlay Layout -->
+            <div class="relative w-full shadow-2xl shadow-red-900/10 rounded-xl overflow-hidden ring-1 ring-neutral-800 group">
+                
+                <!-- Background Image: The presentation board with the empty center -->
+                <img 
+                    src="pres-alpha 0ne-.jpg" 
+                    alt="Alpha One Architectural Presentation Board" 
+                    class="w-full h-auto block object-cover"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                
+                <!-- Fallback layout if image is missing -->
+                <div class="hidden w-full aspect-[2.5/1] bg-neutral-900 items-center justify-center relative p-8">
+                    <div class="absolute inset-0" style="background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 32px 32px;"></div>
+                    <div class="w-full h-full max-w-5xl mx-auto relative z-10 ring-1 ring-neutral-700/50 rounded-lg overflow-hidden">
+                        <iframe
+                            title="Modular Services Enclosure"
+                            frameborder="0"
+                            allowfullscreen
+                            mozallowfullscreen="true"
+                            webkitallowfullscreen="true"
+                            allow="autoplay; fullscreen; xr-spatial-tracking"
+                            src="https://sketchfab.com/models/f8d7393c462b4c009354e65851f9d4b6/embed?autostart=1&ui_theme=dark&dnt=1"
+                            class="w-full h-full bg-neutral-950"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Absolute positioning for the Sketchfab Iframe over the white box -->
+                <div 
+                    class="absolute bg-[#1a1a1a] shadow-inner transition-transform duration-700 group-hover:scale-[1.002]"
+                    style="top: 4.5%; left: 27%; width: 44.8%; height: 91%; border-radius: 4px; overflow: hidden;"
+                >
+                    <iframe
+                        title="Modular Services Enclosure"
+                        frameborder="0"
+                        allowfullscreen
+                        mozallowfullscreen="true"
+                        webkitallowfullscreen="true"
+                        allow="autoplay; fullscreen; xr-spatial-tracking"
+                        src="https://sketchfab.com/models/f8d7393c462b4c009354e65851f9d4b6/embed?autostart=1&ui_theme=dark&dnt=1"
+                        class="w-full h-full border-none"
+                    ></iframe>
+                </div>
+
+                <!-- Overlay hint -->
+                <div class="absolute top-8 right-8 bg-black/80 backdrop-blur-md px-4 py-2 rounded-full border border-neutral-700 flex items-center gap-2 text-xs font-semibold text-white tracking-wider pointer-events-none opacity-70 group-hover:opacity-100 transition-opacity">
+                    <i data-feather="activity" class="text-red-500 w-4 h-4"></i>
+                    LIVE 3D INTERACTIVE VIEWER
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Write-up & Specifications Section -->
+    <section id="specifications" class="w-full max-w-5xl mx-auto px-4 lg:px-8 mt-12">
+        
+        <div class="mb-10 border-b border-neutral-800 pb-6">
+            <h2 class="text-3xl font-bold text-white mb-2">System Specifications & Architecture</h2>
+            <p class="text-neutral-500">Comprehensive technical teardown of the Alpha One modular enclosure.</p>
+        </div>
+
+        <div class="flex flex-col gap-2">
+            
+            <!-- Accordion 1 (Default Open) -->
+            <div class="border border-neutral-800 rounded-lg overflow-hidden mb-4 bg-neutral-900/50 backdrop-blur-sm transition-all duration-300 hover:border-red-900/50">
+                <button class="accordion-btn w-full flex items-center justify-between p-5 text-left focus:outline-none focus:ring-2 focus:ring-red-500/50 focus:ring-inset" data-open="true">
+                    <div class="flex items-center gap-4 text-neutral-100">
+                        <div class="p-2 bg-neutral-800 rounded-md text-red-500">
+                            <i data-feather="shield"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold tracking-wide">Multi-Purpose Use Cases & Operations</h3>
+                    </div>
+                    <i data-feather="chevron-down" class="chevron-icon text-neutral-400 transition-transform duration-300 rotate-180 text-red-500"></i>
+                </button>
+                <div class="accordion-content transition-all duration-500 ease-in-out overflow-hidden max-h-[1000px] opacity-100">
+                    <div class="p-5 pt-0 text-neutral-400 leading-relaxed border-t border-neutral-800/50 mt-2">
+                        <p class="mb-4 text-neutral-300">
+                            The Alpha One enclosure utilizes a scalable structural grid to adapt dynamically to the needs of municipal and regional authorities.
+                        </p>
+                        <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+                            <li class="bg-neutral-950 p-4 rounded-lg border border-neutral-800">
+                                <h4 class="text-white font-bold mb-2 flex items-center gap-2">
+                                    <div class="w-2 h-2 rounded-full bg-red-500"></div>
+                                    Fire & Rescue Station
+                                </h4>
+                                <p class="text-sm">Features dual rapid-deployment apparatus bays, high-clearance overhead doors, heavy-duty gear storage, and integrated hot-zone decontamination showers ensuring minimal turnout times.</p>
+                            </li>
+                            <li class="bg-neutral-950 p-4 rounded-lg border border-neutral-800">
+                                <h4 class="text-white font-bold mb-2 flex items-center gap-2">
+                                    <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                                    EMS Medical Hub
+                                </h4>
+                                <p class="text-sm">Equipped with sterile triage modular blocks, climate-controlled pharmaceutical storage vaults, and dedicated negative pressure isolation rooms for infection control.</p>
+                            </li>
+                            <li class="bg-neutral-950 p-4 rounded-lg border border-neutral-800">
+                                <h4 class="text-white font-bold mb-2 flex items-center gap-2">
+                                    <div class="w-2 h-2 rounded-full bg-amber-500"></div>
+                                    Civic Emergency Center
+                                </h4>
+                                <p class="text-sm">Functions as a localized command EOC during natural disasters. Features redundant communications arrays, dispatch nodes, and a reinforced temporary safe-room core.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordion 2 -->
+            <div class="border border-neutral-800 rounded-lg overflow-hidden mb-4 bg-neutral-900/50 backdrop-blur-sm transition-all duration-300 hover:border-red-900/50">
+                <button class="accordion-btn w-full flex items-center justify-between p-5 text-left focus:outline-none focus:ring-2 focus:ring-red-500/50 focus:ring-inset" data-open="false">
+                    <div class="flex items-center gap-4 text-neutral-100">
+                        <div class="p-2 bg-neutral-800 rounded-md text-red-500">
+                            <i data-feather="layers"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold tracking-wide">Structural Materials & Envelope</h3>
+                    </div>
+                    <i data-feather="chevron-down" class="chevron-icon text-neutral-400 transition-transform duration-300"></i>
+                </button>
+                <div class="accordion-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                    <div class="p-5 pt-0 text-neutral-400 leading-relaxed border-t border-neutral-800/50 mt-2">
+                        <div class="space-y-4">
+                            <p class="text-neutral-300 border-b border-neutral-800 pb-4">
+                                Engineered for extreme durability, the structure combines rapid assembly modularity with the permanence of traditional commercial construction.
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                                <div>
+                                    <h5 class="text-red-400 font-semibold mb-1 uppercase text-xs tracking-wider">Superstructure</h5>
+                                    <p class="text-sm">Heavy-duty prefabricated Red-Oxide Structural Steel I-beams (Type IIB Non-Combustible). Configured via a modular 10x10ft grid framework allowing for rapid on-site bolting and future expansion.</p>
+                                </div>
+                                <div>
+                                    <h5 class="text-red-400 font-semibold mb-1 uppercase text-xs tracking-wider">Cladding & Envelope</h5>
+                                    <p class="text-sm">R-35 Insulated Metal Panels (IMPs) featuring a high-albedo, corrugated aluminum facade. Provides superior thermal efficiency, zero thermal bridging, and extreme resistance to wind-borne debris.</p>
+                                </div>
+                                <div>
+                                    <h5 class="text-red-400 font-semibold mb-1 uppercase text-xs tracking-wider">Glazing Systems</h5>
+                                    <p class="text-sm">High-impact, blast-resistant multi-pane polycarbonate laminates. Integrated with dynamic electrochromic shading systems to mitigate solar heat gain while maintaining daylighting.</p>
+                                </div>
+                                <div>
+                                    <h5 class="text-red-400 font-semibold mb-1 uppercase text-xs tracking-wider">Bays & Flooring</h5>
+                                    <p class="text-sm">Slip-resistant polyaspartic urethane applied over an 8" reinforced concrete slab in all apparatus bays. Equipped with heavy-capacity trench drains, oil/water separators, and radiant floor heating.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordion 3 -->
+            <div class="border border-neutral-800 rounded-lg overflow-hidden mb-4 bg-neutral-900/50 backdrop-blur-sm transition-all duration-300 hover:border-red-900/50">
+                <button class="accordion-btn w-full flex items-center justify-between p-5 text-left focus:outline-none focus:ring-2 focus:ring-red-500/50 focus:ring-inset" data-open="false">
+                    <div class="flex items-center gap-4 text-neutral-100">
+                        <div class="p-2 bg-neutral-800 rounded-md text-red-500">
+                            <i data-feather="file-text"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold tracking-wide">Building Codes & Compliance</h3>
+                    </div>
+                    <i data-feather="chevron-down" class="chevron-icon text-neutral-400 transition-transform duration-300"></i>
+                </button>
+                <div class="accordion-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                    <div class="p-5 pt-0 text-neutral-400 leading-relaxed border-t border-neutral-800/50 mt-2">
+                        <div class="bg-neutral-950 p-6 rounded-lg border border-neutral-800 text-sm">
+                            <p class="mb-6 text-neutral-300">
+                                The Alpha One center exceeds standard municipal building codes, engineered specifically to remain operational during critical stress events.
+                            </p>
+                            <div class="space-y-4">
+                                <div class="flex items-start gap-4">
+                                    <div class="bg-neutral-800 p-2 rounded text-neutral-300"><i data-feather="box"></i></div>
+                                    <div>
+                                        <h5 class="text-white font-bold">IBC Risk Category IV</h5>
+                                        <p class="text-neutral-400">Classified as an "Essential Facility". Structurally engineered with enhanced seismic detailing to remain fully operational during earthquakes, hurricanes, and extreme meteorological events.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <div class="bg-neutral-800 p-2 rounded text-neutral-300"><i data-feather="activity"></i></div>
+                                    <div>
+                                        <h5 class="text-white font-bold">NFPA Compliance Standards</h5>
+                                        <p class="text-neutral-400">Strict adherence to <strong>NFPA 1500 & 1581</strong> for Fire Department Occupational Safety, Health, and Infection Control. Integrated exhaust routing meets <strong>NFPA 1221</strong> for emergency communications centers.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <div class="bg-neutral-800 p-2 rounded text-neutral-300"><i data-feather="wind"></i></div>
+                                    <div>
+                                        <h5 class="text-white font-bold">FEMA P-361 (Safe Room Core)</h5>
+                                        <p class="text-neutral-400">The central reinforced module is constructed to meet FEMA guidelines for Safe Rooms, capable of withstanding EF5 tornado wind speeds (250+ mph) and extreme impact loads.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordion 4 -->
+            <div class="border border-neutral-800 rounded-lg overflow-hidden mb-4 bg-neutral-900/50 backdrop-blur-sm transition-all duration-300 hover:border-red-900/50">
+                <button class="accordion-btn w-full flex items-center justify-between p-5 text-left focus:outline-none focus:ring-2 focus:ring-red-500/50 focus:ring-inset" data-open="false">
+                    <div class="flex items-center gap-4 text-neutral-100">
+                        <div class="p-2 bg-neutral-800 rounded-md text-red-500">
+                            <i data-feather="server"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold tracking-wide">Technical Specifications & Integrations</h3>
+                    </div>
+                    <i data-feather="chevron-down" class="chevron-icon text-neutral-400 transition-transform duration-300"></i>
+                </button>
+                <div class="accordion-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                    <div class="p-5 pt-0 text-neutral-400 leading-relaxed border-t border-neutral-800/50 mt-2">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            
+                            <div class="bg-[#111] p-5 rounded border border-neutral-800/80">
+                                <h5 class="text-white font-bold mb-3 flex items-center gap-2">
+                                    <i data-feather="zap" class="text-red-500 w-5 h-5"></i>
+                                    Energy & MEP Resilience
+                                </h5>
+                                <ul class="space-y-2 text-sm text-neutral-400 list-disc list-inside marker:text-red-600">
+                                    <li><strong>HVAC:</strong> Dedicated Outdoor Air System (DOAS) with hospital-grade HEPA filtration.</li>
+                                    <li><strong>Exhaust:</strong> Automated localized exhaust capture for diesel apparatus fumes.</li>
+                                    <li><strong>Power:</strong> 150kW roof-mounted Solar PV array.</li>
+                                    <li><strong>Storage:</strong> 500kWh solid-state battery microgrid.</li>
+                                    <li><strong>Backup:</strong> Tier 4 Final 1000kW backup diesel generator.</li>
+                                </ul>
+                            </div>
+
+                            <div class="bg-[#111] p-5 rounded border border-neutral-800/80">
+                                <h5 class="text-white font-bold mb-3 flex items-center gap-2">
+                                    <i data-feather="server" class="text-red-500 w-5 h-5"></i>
+                                    Smart Building API
+                                </h5>
+                                <p class="text-sm text-neutral-400 mb-3">
+                                    The facility runs on a centralized Building Management System (BMS) with an open RESTful API for municipal integration.
+                                </p>
+                                <div class="bg-neutral-950 p-3 rounded font-mono text-xs overflow-x-auto border border-neutral-900">
+                                    <span class="text-neutral-500">// Example API Payload: Facility Status</span><br/>
+                                    <span class="text-neutral-400">{</span> <br/>
+                                    &nbsp;&nbsp;<span class="token-key">"facilityId"</span>: <span class="token-string">"A1-ALPHA"</span>, <br/>
+                                    &nbsp;&nbsp;<span class="token-key">"status"</span>: <span class="token-string">"OPERATIONAL"</span>, <br/>
+                                    &nbsp;&nbsp;<span class="token-key">"bays"</span>: <span class="text-neutral-400">[</span> <br/>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-neutral-400">{</span> <span class="token-key">"id"</span>: <span class="text-blue-400">1</span>, <span class="token-key">"doors"</span>: <span class="token-string">"OPEN"</span>, <span class="token-key">"apparatus"</span>: <span class="token-string">"ENGINE_04"</span> <span class="text-neutral-400">}</span>, <br/>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-neutral-400">{</span> <span class="token-key">"id"</span>: <span class="text-blue-400">2</span>, <span class="token-key">"doors"</span>: <span class="token-string">"CLOSED"</span>, <span class="token-key">"apparatus"</span>: <span class="token-string">"AMB_12"</span> <span class="text-neutral-400">}</span> <br/>
+                                    &nbsp;&nbsp;<span class="text-neutral-400">]</span>, <br/>
+                                    &nbsp;&nbsp;<span class="token-key">"power_source"</span>: <span class="token-string">"MICROGRID_SOLAR"</span> <br/>
+                                    <span class="text-neutral-400">}</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="mt-20 border-t border-neutral-900 bg-[#050505] py-8 text-center text-sm text-neutral-600">
+        <div class="max-w-5xl mx-auto px-4">
+            <p>© 2026 ALPHA ONE Modular Infrastructure. All specifications subject to regional engineering review.</p>
+            <div class="mt-2 flex justify-center gap-4">
+                <span class="hover:text-neutral-300 cursor-pointer transition-colors">Privacy Policy</span>
+                <span>|</span>
+                <span class="hover:text-neutral-300 cursor-pointer transition-colors">Building Standards</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Logic Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize Feather Icons
+            feather.replace();
+
+            // Accordion Toggle Logic
+            const accordionBtns = document.querySelectorAll('.accordion-btn');
+            
+            accordionBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('.chevron-icon');
+                    const isOpen = this.getAttribute('data-open') === 'true';
+
+                    if (isOpen) {
+                        // Close it
+                        content.classList.remove('max-h-[1000px]', 'opacity-100');
+                        content.classList.add('max-h-0', 'opacity-0');
+                        icon.classList.remove('rotate-180', 'text-red-500');
+                        this.setAttribute('data-open', 'false');
+                    } else {
+                        // Open it
+                        content.classList.remove('max-h-0', 'opacity-0');
+                        content.classList.add('max-h-[1000px]', 'opacity-100');
+                        icon.classList.add('rotate-180', 'text-red-500');
+                        this.setAttribute('data-open', 'true');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
